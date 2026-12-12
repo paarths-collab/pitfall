@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Daily traffic archive (`.github/workflows/traffic-archive.yml`,
+  `scripts/archive_traffic.py`): saves GitHub clones, page views, referrers,
+  popular pages and PyPI downloads to `metrics/traffic.json`, since GitHub keeps
+  only 14 days. Needs a `TRAFFIC_TOKEN` secret with Administration: Read-only.
+
 ## [0.3.3] - 2026-07-29
 
 ### Fixed

@@ -1,0 +1,362 @@
+{
+  "repo": "paarths-collab/pitfall",
+  "clones": {
+    "2026-05-19": {
+      "count": 4,
+      "uniques": 1
+    },
+    "2026-05-20": {
+      "count": 6,
+      "uniques": 2
+    },
+    "2026-05-21": {
+      "count": 7,
+      "uniques": 2
+    },
+    "2026-05-22": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-05-23": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-05-24": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-05-25": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-05-26": {
+      "count": 6,
+      "uniques": 1
+    },
+    "2026-05-27": {
+      "count": 7,
+      "uniques": 3
+    },
+    "2026-05-28": {
+      "count": 10,
+      "uniques": 2
+    },
+    "2026-05-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-05-30": {
+      "count": 2,
+      "uniques": 1
+    },
+    "2026-05-31": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-06-01": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-06-02": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-06-03": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-06-04": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-06-05": {
+      "count": 3,
+      "uniques": 3
+    },
+    "2026-06-06": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-06-07": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-06-08": {
+      "count": 5,
+      "uniques": 3
+    },
+    "2026-06-09": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-06-10": {
+      "count": 7,
+      "uniques": 5
+    },
+    "2026-06-12": {
+      "count": 5,
+      "uniques": 4
+    },
+    "2026-06-13": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-06-14": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-06-15": {
+      "count": 5,
+      "uniques": 5
+    },
+    "2026-06-16": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-06-17": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-06-18": {
+      "count": 5,
+      "uniques": 4
+    },
+    "2026-06-19": {
+      "count": 2,
+      "uniques": 1
+    },
+    "2026-06-20": {
+      "count": 23,
+      "uniques": 10
+    },
+    "2026-06-21": {
+      "count": 43,
+      "uniques": 12
+    },
+    "2026-06-22": {
+      "count": 72,
+      "uniques": 20
+    },
+    "2026-06-23": {
+      "count": 19,
+      "uniques": 7
+    },
+    "2026-06-24": {
+      "count": 5,
+      "uniques": 4
+    },
+    "2026-06-25": {
+      "count": 19,
+      "uniques": 4
+    },
+    "2026-07-14": {
+      "count": 5,
+      "uniques": 4
+    },
+    "2026-07-15": {
+      "count": 7,
+      "uniques": 2
+    },
+    "2026-07-16": {
+      "count": 4,
+      "uniques": 2
+    },
+    "2026-07-17": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-07-18": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-07-19": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-07-20": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-07-21": {
+      "count": 5,
+      "uniques": 3
+    },
+    "2026-07-22": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-07-23": {
+      "count": 6,
+      "uniques": 5
+    },
+    "2026-07-24": {
+      "count": 7,
+      "uniques": 6
+    },
+    "2026-07-25": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-07-26": {
+      "count": 5,
+      "uniques": 4
+    },
+    "2026-07-27": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-11-28": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-11-29": {
+      "count": 6,
+      "uniques": 5
+    },
+    "2026-11-30": {
+      "count": 4,
+      "uniques": 3
+    },
+    "2026-12-01": {
+      "count": 4,
+      "uniques": 3
+    },
+    "2026-12-02": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-12-03": {
+      "count": 4,
+      "uniques": 4
+    },
+    "2026-12-04": {
+      "count": 6,
+      "uniques": 3
+    },
+    "2026-12-05": {
+      "count": 3,
+      "uniques": 3
+    },
+    "2026-12-06": {
+      "count": 4,
+      "uniques": 4
+    },
+    "2026-12-07": {
+      "count": 7,
+      "uniques": 6
+    },
+    "2026-12-08": {
+      "count": 14,
+      "uniques": 6
+    },
+    "2026-12-09": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-10": {
+      "count": 24,
+      "uniques": 10
+    },
+    "2026-12-11": {
+      "count": 2,
+      "uniques": 2
+    }
+  },
+  "views": {
+    "2026-11-28": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-30": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-01": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-02": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-03": {
+      "count": 2,
+      "uniques": 1
+    },
+    "2026-12-04": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-05": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-06": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-07": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-08": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-11": {
+      "count": 1,
+      "uniques": 1
+    }
+  },
+  "referrers": {
+    "2026-12-12": [
+      {
+        "referrer": "github.com",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "referrer": "chatgpt.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
+  },
+  "paths": {
+    "2026-12-12": [
+      {
+        "path": "/paarths-collab/pitfall",
+        "title": "Overview",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "path": "/paarths-collab/pitfall/commit/9dd93dafc0bc89bc952cb3975cdce2cc59302fa6",
+        "title": "/commit/9dd93dafc0bc89bc952cb3975cdce2cc59302fa6",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
+  },
+  "pypi": {},
+  "updated_at": "2026-12-12T09:57:07+00:00",
+  "notes": {
+    "clones": "GitHub /traffic/clones. 'uniques' is GitHub's per-day count; summing it across days double-counts repeat cloners. Agents, crawlers and fresh cloud sandboxes clone without visiting the page, so clones overstate human interest.",
+    "views": "GitHub /traffic/views: page views on github.com, the closest signal to humans.",
+    "referrers": "Top referrers over the 14 days before each snapshot date (not per day).",
+    "paths": "Top pages over the 14 days before each snapshot date (not per day).",
+    "pypi": "pypistats.org daily downloads without mirrors. Includes CI and bot installs."
+  }
+}
